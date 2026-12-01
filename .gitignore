@@ -18,3 +18,9 @@ package-lock.json
 
 # Ignore folders related to IDEs
 .vscode/
+
+# macOS
+.DS_Store
+
+# Local paper drafts (under review - do not publish)
+papers/

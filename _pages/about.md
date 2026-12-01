@@ -2,69 +2,22 @@
 permalink: /
 title: "Dwij Mehta"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am **Dwij**, a PhD candidate at the **University of Minnesota**. My research focuses on [**your specific research area**] within the broader field of [**your discipline**].
+I am a Computer Science PhD student at the **University of Minnesota – Twin Cities**, advised by [Prof. Vipin Kumar](https://www-users.cse.umn.edu/~kumar001/). I am looking for **ML or research scientist internships for Summer 2027**.
 
-## Research Focus
+I am interested in studying the **science of AI**. Scaling up models has taken us remarkably far, and I believe that many of the greatest leaps in technology have come from a deep understanding of the systems we build. I see understanding, trust, and generalisation as tightly intertwined. We still have much to learn about what modern AI systems learn during training and when we can trust them to generalise.
 
-My doctoral research investigates [**brief description of your main research question or area**]. I am particularly interested in [**specific aspects of your research**] and their implications for [**broader field or applications**].
+The move from bicycles to aeroplanes allowed us to travel much faster and farther. It also made it more important to understand how these systems work and under what conditions they can fail. In that same spirit, I want to understand the capabilities and limits of modern AI systems as we come to rely on them for more demanding tasks. Broadly, I am interested in how the choice and composition of training data shape a model's ability to generalise. I am also interested in exploring how we can organise the flow of information in and out of a model in ways that reflect the structure of the problem.
 
-**Research Areas:**
-- [**Primary research area 1**]
-- [**Primary research area 2**]
-- [**Primary research area 3**]
+Before my PhD, I spent two years as a software engineer at **Google**, building model-serving and cloud infrastructure for Google Cloud VMware Engine. I received my B.E. in Computer Science, with a minor in Finance, from **BITS Pilani**.
 
-## Academic Background
+## Education
 
-- **PhD Candidate** in [**Your Department**], University of Minnesota (Expected: [**Year**])
-- **Master's Degree** in [**Field**], [**Institution**] ([**Year**])
-- **Bachelor's Degree** in [**Field**], [**Institution**] ([**Year**])
+- **PhD, Computer Science**, University of Minnesota – Twin Cities (2025 – present) · GPA: 4.00/4.00
+- **B.E., Computer Science & Minor in Finance**, BITS Pilani (2019 – 2023) · GPA: 9.20/10.00
 
-## Current Work
-
-I am currently working on my dissertation titled "[**Your Dissertation Title**]" under the supervision of [**Your Advisor's Name**]. My research combines [**methodologies or approaches**] to address [**research problem**].
-
-## Research Interests
-
-- [**Specific interest 1**]
-- [**Specific interest 2**]
-- [**Specific interest 3**]
-- [**Specific interest 4**]
-
-## Publications & Presentations
-
-I have published [**X**] peer-reviewed articles and presented my work at [**X**] national and international conferences. My research has been published in journals such as [**Journal Names**].
-
-## Teaching Experience
-
-I have served as a teaching assistant for [**courses**] and have experience in [**teaching areas**]. I am passionate about [**teaching philosophy or approach**].
-
-## Professional Activities
-
-- Member of [**Professional Organizations**]
-- Reviewer for [**Journals/Conferences**]
-- Organizing committee member for [**Conferences/Workshops**]
-
-## Contact Information
-
-I welcome collaborations and discussions related to my research areas. Please feel free to reach out via:
-
-- **Email**: [**your.email@umn.edu**]
-- **Office**: [**Building and Room Number**], University of Minnesota
-- **Department**: [**Your Department Name**]
-
-## Recent Updates
-
-- [**Month Year**]: [**Recent achievement or update**]
-- [**Month Year**]: [**Recent achievement or update**]
-- [**Month Year**]: [**Recent achievement or update**]
-
----
-
-*"The important thing is not to stop questioning. Curiosity has its own reason for existence." - Albert Einstein*
-
-*Thank you for visiting my academic website. I look forward to connecting with fellow researchers and scholars.*
+See my [publications](/publications/) or [CV](/cv/) for more.

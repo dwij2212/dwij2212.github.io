@@ -13,7 +13,6 @@
 
     "themes",
     "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
-    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
 
     "include/mixins",
     "vendor/susy/susy",
@@ -41,3 +40,39 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+/* Publications list */
+.pub {
+  margin: 0 0 1.75em;
+
+  p { margin: 0.35em 0; }
+}
+
+/* Inline PDF viewer (CV page) */
+.pdf-viewer {
+  margin-top: 1em;
+
+  /* The page column leaves an empty 2/12 gutter on the right on wide screens.
+     Let the CV extend into it so the letter-size page stays readable. */
+  @include breakpoint($large) {
+    width: 125%;
+  }
+}
+
+.pdf-viewer__page {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 1.5em;
+  border: 1px solid var(--global-border-color);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.pdf-viewer__frame {
+  width: 100%;
+  height: 85vh;
+  border: 1px solid var(--global-border-color);
+}
+
+.pdf-viewer__loading {
+  color: $gray;
+}

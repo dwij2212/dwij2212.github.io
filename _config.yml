@@ -6,11 +6,11 @@ locale                   : "en-US"
 site_theme               : "default"
 title                    : "Dwij Mehta"
 title_separator          : "|"
-name                     : &name "Dwij"
-description              : &description "PhD Candidate at University of Minnesota - Research and Academic Profile"
-url                      : https://dwij2212.github.io # Update this with your actual GitHub Pages URL
+name                     : &name "Dwij Mehta"
+description              : &description "Dwij Mehta is a Computer Science PhD student at the University of Minnesota working on science-informed world models, training-data design, and generative modeling."
+url                      : https://dwij2212.github.io
 baseurl                  : ""
-repository               : "dwij2212/dwij2212.github.io" # Update with your actual repository
+repository               : "dwij2212/dwij2212.github.io"
 
 # Site Author - Academic information for the sidebar
 author:
@@ -18,7 +18,7 @@ author:
   avatar           : "profile.jpeg"
   name             : "Dwij Mehta"
   pronouns         : "he/him"
-  bio              : "PhD Candidate"
+  bio              : "CS PhD Student"
   location         : "Minneapolis, MN"
   employer         : "University of Minnesota"
   email            : "mehta423@umn.edu"
@@ -39,7 +39,7 @@ author:
   bitbucket        : # Username
   codepen          : # Username
   dribbble         : # Username
-  github           : "dwij2212" # Update with your GitHub username
+  github           : "dwij2212"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name
 
@@ -80,12 +80,13 @@ publication_category:
     title: 'Conference Papers'
 
 # Site Settings
+atom_feed:
+  hide                   : true # no blog posts, so hide the RSS link
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
   provider               : false # Set to "disqus" or other if you want comments
 
@@ -179,16 +180,7 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
-  talks:
     output: true
     permalink: /:collection/:path/
 
@@ -217,33 +209,6 @@ defaults:
   - scope:
       path: ""
       type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: false
-  # Talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
-      comments: false
-  # Teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: false
-  # Portfolio
-  - scope:
-      path: ""
-      type: portfolio
     values:
       layout: single
       author_profile: true
