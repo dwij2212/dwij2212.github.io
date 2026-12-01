@@ -117,9 +117,10 @@ social:
 
 # Analytics
 analytics:
-  provider               : false # Set to "google" if you want Google Analytics
+  provider               : "custom" # Google Tag Manager, see _includes/analytics-providers/custom.html
+  gtm_id                 : "GTM-5447S8MQ"
   google:
-    tracking_id          : # Add your Google Analytics tracking ID
+    tracking_id          :
 
 # Reading Files
 include:
